@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.jps_saahil.twa",
+        "sha256_cert_fingerprints": ["01:29:17:36:9A:B9:53:6B:09:95:AC:72:95:2F:F4:80:C6:E9:C4:CE:53:0A:25:09:2B:64:A2:50:4D:73:6D:37"]
+      }
+    }]
